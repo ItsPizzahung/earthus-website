@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <!-- A Vietnamese street tea stall (trà đá): low table, plastic stools, tea, ashtray and a parked motorbike -->
+  <defs>
+    <symbol id="butt" viewBox="0 0 34 12">
+      <rect x="0" y="2.5" width="3" height="7" rx="1.5" fill="#6b6259"/>
+      <rect x="2" y="2" width="11" height="8" fill="#fff8ec" stroke="#c9bca6"/>
+      <rect x="13" y="1" width="20" height="10" rx="2.5" fill="#ff7a1a"/>
+      <circle cx="18" cy="4" r="1" fill="#c2410c"/>
+      <circle cx="24" cy="7.5" r="1" fill="#c2410c"/>
+      <circle cx="29" cy="4.5" r="1" fill="#c2410c"/>
+    </symbol>
+  </defs>
+
+  <rect width="320" height="240" rx="24" fill="#fff8ec"/>
+
+  <!-- tree and its shade -->
+  <rect x="268" y="40" width="14" height="150" fill="#7a3e1d"/>
+  <circle cx="262" cy="44" r="34" fill="#22a55a"/>
+  <circle cx="292" cy="58" r="26" fill="#5fd38d"/>
+  <circle cx="240" cy="62" r="22" fill="#5fd38d"/>
+
+  <!-- ground -->
+  <rect x="16" y="176" width="288" height="48" rx="10" fill="#e9dfcf"/>
+
+  <!-- motorbike in the background -->
+  <g transform="translate(26 96)">
+    <circle cx="16" cy="70" r="16" fill="#1f1a14"/>
+    <circle cx="16" cy="70" r="7" fill="#e9dfcf"/>
+    <circle cx="84" cy="70" r="16" fill="#1f1a14"/>
+    <circle cx="84" cy="70" r="7" fill="#e9dfcf"/>
+    <path d="M14 62q6-26 30-26h26l14 26z" fill="#e63946"/>
+    <rect x="40" y="26" width="34" height="10" rx="5" fill="#1f1a14"/>
+    <path d="M84 62L74 16h12" stroke="#1f1a14" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- low plastic table -->
+  <rect x="120" y="136" width="120" height="12" rx="4" fill="#3a86ff"/>
+  <path d="M128 148l-6 38M232 148l6 38" stroke="#2f6fde" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- teapot and glasses of iced tea -->
+  <ellipse cx="148" cy="122" rx="16" ry="14" fill="#5fd38d"/>
+  <path d="M132 120q-12-2-12-12" stroke="#5fd38d" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <rect x="142" y="104" width="12" height="6" rx="3" fill="#22a55a"/>
+  <path d="M176 112h14l-2 24h-10z" fill="#ffb347" fill-opacity=".85" stroke="#fff" stroke-width="1.5"/>
+  <path d="M200 112h14l-2 24h-10z" fill="#ffb347" fill-opacity=".85" stroke="#fff" stroke-width="1.5"/>
+
+  <!-- ashtray with butts and smoke -->
+  <ellipse cx="224" cy="134" rx="12" ry="4" fill="#8e9aaf"/>
+  <use href="#butt" width="22" height="8" transform="translate(212 126) rotate(-14)"/>
+  <use href="#butt" width="22" height="8" transform="translate(220 130) rotate(18)"/>
+  <path d="M214 126c-8-8 6-12-2-22c-5-7 3-10 0-16" stroke="#8d877d" stroke-width="2" fill="none" stroke-linecap="round" stroke-opacity=".6"/>
+
+  <!-- stools -->
+  <path d="M104 160h26l4 30h-8l-3-16h-12l-3 16h-8z" fill="#e63946"/>
+  <rect x="100" y="154" width="34" height="8" rx="3" fill="#ff5a5f"/>
+  <path d="M232 160h26l4 30h-8l-3-16h-12l-3 16h-8z" fill="#e63946"/>
+  <rect x="228" y="154" width="34" height="8" rx="3" fill="#ff5a5f"/>
+
+  <!-- butts dropped under the table -->
+  <use href="#butt" width="24" height="9" transform="translate(160 196) rotate(10)"/>
+  <use href="#butt" width="24" height="9" transform="translate(196 204) rotate(-24)"/>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <!-- Cross-section of soil: a buried butt leaks chemicals; the clover beside it is small and wilting -->
+  <defs>
+    <symbol id="butt" viewBox="0 0 34 12">
+      <rect x="0" y="2.5" width="3" height="7" rx="1.5" fill="#6b6259"/>
+      <rect x="2" y="2" width="11" height="8" fill="#fff8ec" stroke="#c9bca6"/>
+      <rect x="13" y="1" width="20" height="10" rx="2.5" fill="#ff7a1a"/>
+      <circle cx="18" cy="4" r="1" fill="#c2410c"/>
+      <circle cx="24" cy="7.5" r="1" fill="#c2410c"/>
+      <circle cx="29" cy="4.5" r="1" fill="#c2410c"/>
+    </symbol>
+    <clipPath id="card"><rect width="320" height="240" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <!-- sky -->
+    <rect width="320" height="240" fill="#bfe9ff"/>
+    <circle cx="272" cy="38" r="20" fill="#ffd447"/>
+
+    <!-- soil layers -->
+    <path d="M0 88q40-8 80 0t80 0t80 0t80 0V240H0z" fill="#3f8f3a"/>
+    <path d="M0 98q40-8 80 0t80 0t80 0t80 0V240H0z" fill="#a0562b"/>
+    <path d="M0 150q50 10 100 0t110 0t110 0V240H0z" fill="#7a3e1d"/>
+    <path d="M0 200q60-8 120 0t110 0t90 0V240H0z" fill="#5a2c13"/>
+
+    <!-- pebbles -->
+    <g fill="#c98a5c">
+      <ellipse cx="40" cy="130" rx="7" ry="5"/>
+      <ellipse cx="250" cy="118" rx="5" ry="4"/>
+      <ellipse cx="290" cy="170" rx="8" ry="5"/>
+      <ellipse cx="60" cy="214" rx="6" ry="4"/>
+    </g>
+
+    <!-- healthy clover on the left -->
+    <path d="M70 90q-4-24 0-44" stroke="#2f9e44" stroke-width="4" fill="none"/>
+    <g fill="#51cf66">
+      <circle cx="61" cy="42" r="10"/>
+      <circle cx="79" cy="42" r="10"/>
+      <circle cx="70" cy="28" r="10"/>
+    </g>
+    <path d="M70 100q-10 30-4 60M70 104q14 24 10 54M70 110q-22 16-26 40" stroke="#ffe0b8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+    <!-- stunted clover next to the butt -->
+    <path d="M190 90q6-12 2-22" stroke="#7a9e3a" stroke-width="3.5" fill="none"/>
+    <g fill="#a3b84a">
+      <ellipse cx="184" cy="68" rx="7" ry="5" transform="rotate(30 184 68)"/>
+      <ellipse cx="198" cy="66" rx="7" ry="5" transform="rotate(-30 198 66)"/>
+    </g>
+    <path d="M190 100q-4 10 2 18" stroke="#ffe0b8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+    <!-- buried butt -->
+    <use href="#butt" width="68" height="24" transform="translate(208 112) rotate(14)"/>
+
+    <!-- chemicals leaking out -->
+    <g fill="#c77dff">
+      <circle cx="214" cy="146" r="4"/>
+      <circle cx="228" cy="158" r="3"/>
+      <circle cx="244" cy="152" r="5"/>
+      <circle cx="262" cy="166" r="3.5"/>
+      <circle cx="200" cy="162" r="3"/>
+    </g>
+    <g fill="#5ff0c0">
+      <circle cx="236" cy="172" r="3"/>
+      <circle cx="220" cy="182" r="4"/>
+      <circle cx="252" cy="186" r="3"/>
+    </g>
+  </g>
+</svg>

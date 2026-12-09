@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <!-- Lab glassware: a butt soaking in a beaker, a flask, test tubes and a molecule -->
+  <defs>
+    <symbol id="butt" viewBox="0 0 34 12">
+      <rect x="0" y="2.5" width="3" height="7" rx="1.5" fill="#6b6259"/>
+      <rect x="2" y="2" width="11" height="8" fill="#fff8ec" stroke="#c9bca6"/>
+      <rect x="13" y="1" width="20" height="10" rx="2.5" fill="#ff7a1a"/>
+      <circle cx="18" cy="4" r="1" fill="#c2410c"/>
+      <circle cx="24" cy="7.5" r="1" fill="#c2410c"/>
+      <circle cx="29" cy="4.5" r="1" fill="#c2410c"/>
+    </symbol>
+  </defs>
+
+  <rect width="320" height="240" rx="24" fill="#efe6ff"/>
+  <rect x="16" y="196" width="288" height="28" rx="10" fill="#c9b6f2"/>
+
+  <!-- beaker with a soaking butt -->
+  <path d="M40 100h80v90a8 8 0 0 1-8 8H48a8 8 0 0 1-8-8z" fill="#fff" fill-opacity=".7" stroke="#6d28d9" stroke-width="3"/>
+  <path d="M43 136h74v54a6 6 0 0 1-6 6H49a6 6 0 0 1-6-6z" fill="#a86b2d" fill-opacity=".75"/>
+  <use href="#butt" width="50" height="18" transform="translate(54 150) rotate(-15)"/>
+  <path d="M52 120h12M52 108h8" stroke="#6d28d9" stroke-width="2"/>
+
+  <!-- conical flask with green liquid -->
+  <path d="M160 70h24v40l34 78a8 8 0 0 1-7 11h-78a8 8 0 0 1-7-11l34-78z" fill="#fff" fill-opacity=".7" stroke="#6d28d9" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M146 150h52l18 40a6 6 0 0 1-5 8h-78a6 6 0 0 1-5-8z" fill="#5fd38d"/>
+  <circle cx="166" cy="172" r="4" fill="#fff" fill-opacity=".7"/>
+  <circle cx="180" cy="182" r="3" fill="#fff" fill-opacity=".7"/>
+  <circle cx="176" cy="54" r="5" fill="none" stroke="#6d28d9" stroke-width="2"/>
+  <circle cx="186" cy="38" r="3.5" fill="none" stroke="#6d28d9" stroke-width="2"/>
+
+  <!-- test tubes -->
+  <rect x="240" y="120" width="64" height="10" rx="3" fill="#6d28d9"/>
+  <g stroke="#6d28d9" stroke-width="2.5" fill="#fff" fill-opacity=".7">
+    <rect x="248" y="96" width="14" height="96" rx="7"/>
+    <rect x="280" y="96" width="14" height="96" rx="7"/>
+  </g>
+  <rect x="250" y="150" width="10" height="40" rx="5" fill="#ff4f8b"/>
+  <rect x="282" y="140" width="10" height="50" rx="5" fill="#ffd447"/>
+
+  <!-- molecule -->
+  <g stroke="#1f1a14" stroke-width="3">
+    <path d="M232 40l26 14M258 54l24-14M258 54v26"/>
+  </g>
+  <circle cx="232" cy="40" r="9" fill="#ff3b30"/>
+  <circle cx="282" cy="40" r="9" fill="#3a86ff"/>
+  <circle cx="258" cy="54" r="11" fill="#1f1a14"/>
+  <circle cx="258" cy="82" r="8" fill="#fff" stroke="#1f1a14" stroke-width="2"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <!-- A magnifying glass checking a speech bubble that has a cigarette butt in it -->
+  <defs>
+    <symbol id="butt" viewBox="0 0 34 12">
+      <rect x="0" y="2.5" width="3" height="7" rx="1.5" fill="#6b6259"/>
+      <rect x="2" y="2" width="11" height="8" fill="#fff8ec" stroke="#c9bca6"/>
+      <rect x="13" y="1" width="20" height="10" rx="2.5" fill="#ff7a1a"/>
+      <circle cx="18" cy="4" r="1" fill="#c2410c"/>
+      <circle cx="24" cy="7.5" r="1" fill="#c2410c"/>
+      <circle cx="29" cy="4.5" r="1" fill="#c2410c"/>
+    </symbol>
+  </defs>
+
+  <rect width="320" height="240" rx="24" fill="#ffd6e7"/>
+
+  <!-- speech bubble -->
+  <path d="M40 40h170a20 20 0 0 1 20 20v70a20 20 0 0 1-20 20H100l-34 30 6-30H40a20 20 0 0 1-20-20V60a20 20 0 0 1 20-20z" fill="#fff" stroke="#1f1a14" stroke-width="4" stroke-linejoin="round"/>
+  <use href="#butt" width="102" height="36" transform="translate(64 78)"/>
+  <!-- a question mark made of shapes -->
+  <path d="M190 70a12 12 0 1 1 12 12v10" stroke="#ff4f8b" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <circle cx="202" cy="106" r="4" fill="#ff4f8b"/>
+
+  <!-- magnifying glass -->
+  <path d="M250 180l40 40" stroke="#1f1a14" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="220" cy="150" r="44" fill="#bfe9ff" fill-opacity=".6" stroke="#6d28d9" stroke-width="10"/>
+  <path d="M196 132a28 28 0 0 1 22-14" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+  <!-- tick inside the glass -->
+  <path d="M204 152l12 12 22-26" stroke="#22a55a" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- sparkles -->
+  <g fill="#ffd447">
+    <path d="M280 40l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/>
+    <path d="M40 186l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+  </g>
+</svg>

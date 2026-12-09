@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <!-- A Hanoi street sweeper in a conical hat sweeps up butts; coins show the cost -->
+  <defs>
+    <symbol id="butt" viewBox="0 0 34 12">
+      <rect x="0" y="2.5" width="3" height="7" rx="1.5" fill="#6b6259"/>
+      <rect x="2" y="2" width="11" height="8" fill="#fff8ec" stroke="#c9bca6"/>
+      <rect x="13" y="1" width="20" height="10" rx="2.5" fill="#ff7a1a"/>
+      <circle cx="18" cy="4" r="1" fill="#c2410c"/>
+      <circle cx="24" cy="7.5" r="1" fill="#c2410c"/>
+      <circle cx="29" cy="4.5" r="1" fill="#c2410c"/>
+    </symbol>
+  </defs>
+
+  <rect width="320" height="240" rx="24" fill="#e3f7ea"/>
+  <rect x="16" y="190" width="288" height="34" rx="10" fill="#cfc6b6"/>
+
+  <!-- rubbish cart -->
+  <rect x="210" y="120" width="80" height="62" rx="6" fill="#22a55a"/>
+  <rect x="204" y="112" width="92" height="12" rx="4" fill="#1a7f45"/>
+  <circle cx="226" cy="188" r="12" fill="#1f1a14"/>
+  <circle cx="226" cy="188" r="5" fill="#cfc6b6"/>
+  <circle cx="276" cy="188" r="12" fill="#1f1a14"/>
+  <circle cx="276" cy="188" r="5" fill="#cfc6b6"/>
+
+  <!-- worker -->
+  <rect x="96" y="150" width="12" height="40" rx="5" fill="#2b2a28"/>
+  <rect x="114" y="150" width="12" height="40" rx="5" fill="#2b2a28"/>
+  <rect x="90" y="96" width="42" height="64" rx="14" fill="#ff7a1a"/>
+  <rect x="90" y="128" width="42" height="8" fill="#ffd447"/>
+  <circle cx="111" cy="82" r="15" fill="#f1c27d"/>
+  <!-- conical hat (nón lá) -->
+  <path d="M78 76L111 44L144 76z" fill="#f4e3b2" stroke="#d9c38a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M94 66h34M102 58h18" stroke="#d9c38a" stroke-width="1.5"/>
+  <!-- arms and broom -->
+  <path d="M96 110l-22 44M126 110l-26 48" stroke="#ff7a1a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M62 84l20 108" stroke="#c98a3c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M70 186l-22 22h50l-10-26z" fill="#e8c26a"/>
+  <path d="M56 206l8-18M66 208l6-20M76 208l4-20M86 208l2-20" stroke="#c99a3a" stroke-width="2"/>
+
+  <!-- swept butts -->
+  <use href="#butt" width="30" height="11" transform="translate(28 200) rotate(-10)"/>
+  <use href="#butt" width="30" height="11" transform="translate(140 204) rotate(14)"/>
+  <use href="#butt" width="30" height="11" transform="translate(170 196) rotate(-24)"/>
+
+  <!-- coins: someone has to pay -->
+  <g>
+    <circle cx="190" cy="54" r="18" fill="#ffd447" stroke="#e0a800" stroke-width="3"/>
+    <circle cx="226" cy="40" r="14" fill="#ffd447" stroke="#e0a800" stroke-width="3"/>
+    <circle cx="256" cy="66" r="16" fill="#ffd447" stroke="#e0a800" stroke-width="3"/>
+    <path d="M190 44v20M226 32v16M256 56v20" stroke="#e0a800" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

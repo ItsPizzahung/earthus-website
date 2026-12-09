@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <!-- A sunny beach with an umbrella, a sun lounger and butts in the sand -->
+  <defs>
+    <symbol id="butt" viewBox="0 0 34 12">
+      <rect x="0" y="2.5" width="3" height="7" rx="1.5" fill="#6b6259"/>
+      <rect x="2" y="2" width="11" height="8" fill="#fff8ec" stroke="#c9bca6"/>
+      <rect x="13" y="1" width="20" height="10" rx="2.5" fill="#ff7a1a"/>
+      <circle cx="18" cy="4" r="1" fill="#c2410c"/>
+      <circle cx="24" cy="7.5" r="1" fill="#c2410c"/>
+      <circle cx="29" cy="4.5" r="1" fill="#c2410c"/>
+    </symbol>
+    <clipPath id="card"><rect width="320" height="240" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="320" height="240" fill="#8fdcff"/>
+    <circle cx="260" cy="46" r="26" fill="#ffd447"/>
+    <circle cx="260" cy="46" r="36" fill="#ffd447" fill-opacity=".3"/>
+
+    <!-- sea -->
+    <rect y="100" width="320" height="50" fill="#0f8f9c"/>
+    <path d="M0 108q20-6 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" stroke="#fff" stroke-opacity=".4" stroke-width="3" fill="none"/>
+    <path d="M0 150q40-14 80 0t80 0t80 0t80 0" fill="#fff" fill-opacity=".7"/>
+
+    <!-- sand -->
+    <path d="M0 150q40-10 80 0t80 0t80 0t80 0V240H0z" fill="#f6d98a"/>
+
+    <!-- umbrella -->
+    <path d="M116 70l8 120" stroke="#7a3e1d" stroke-width="4"/>
+    <path d="M56 84a64 40 0 0 1 126-14z" fill="#e63946"/>
+    <path d="M86 78a40 34 0 0 1 32-20l2 18z" fill="#fff"/>
+    <path d="M138 66a40 34 0 0 1 28 10l-40 4z" fill="#fff"/>
+
+    <!-- sun lounger and towel -->
+    <path d="M150 184l40-26h80l-14 26z" fill="#3a86ff"/>
+    <path d="M160 184v14M250 184v14" stroke="#2f6fde" stroke-width="4"/>
+    <rect x="200" y="158" width="40" height="26" fill="#ff4f8b" transform="skewX(-30)"/>
+
+    <!-- butts in the sand -->
+    <use href="#butt" width="28" height="10" transform="translate(40 190) rotate(-14)"/>
+    <use href="#butt" width="28" height="10" transform="translate(80 210) rotate(20)"/>
+    <use href="#butt" width="28" height="10" transform="translate(130 216) rotate(-30)"/>
+    <use href="#butt" width="28" height="10" transform="translate(200 210) rotate(8)"/>
+    <use href="#butt" width="28" height="10" transform="translate(250 220) rotate(-6)"/>
+    <use href="#butt" width="28" height="10" transform="translate(20 222) rotate(160)"/>
+    <use href="#butt" width="28" height="10" transform="translate(286 198) rotate(40)"/>
+  </g>
+</svg>

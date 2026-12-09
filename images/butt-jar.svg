@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <!-- A glass jar stuffed with cigarette butts -->
+  <defs>
+    <symbol id="butt" viewBox="0 0 34 12">
+      <rect x="0" y="2.5" width="3" height="7" rx="1.5" fill="#6b6259"/>
+      <rect x="2" y="2" width="11" height="8" fill="#fff8ec" stroke="#c9bca6"/>
+      <rect x="13" y="1" width="20" height="10" rx="2.5" fill="#ff7a1a"/>
+      <circle cx="18" cy="4" r="1" fill="#c2410c"/>
+      <circle cx="24" cy="7.5" r="1" fill="#c2410c"/>
+      <circle cx="29" cy="4.5" r="1" fill="#c2410c"/>
+    </symbol>
+    <clipPath id="inside"><rect x="94" y="66" width="132" height="146" rx="18"/></clipPath>
+  </defs>
+
+  <rect width="320" height="240" rx="24" fill="#fff3e0"/>
+
+  <!-- butts inside the jar -->
+  <g clip-path="url(#inside)">
+    <rect x="94" y="66" width="132" height="146" fill="#fde7c7"/>
+    <use href="#butt" width="40" height="14" transform="translate(98 196) rotate(-8)"/>
+    <use href="#butt" width="40" height="14" transform="translate(140 200) rotate(12)"/>
+    <use href="#butt" width="40" height="14" transform="translate(182 194) rotate(-20)"/>
+    <use href="#butt" width="40" height="14" transform="translate(104 176) rotate(24)"/>
+    <use href="#butt" width="40" height="14" transform="translate(150 178) rotate(-30)"/>
+    <use href="#butt" width="40" height="14" transform="translate(186 170) rotate(10)"/>
+    <use href="#butt" width="40" height="14" transform="translate(96 152) rotate(-14)"/>
+    <use href="#butt" width="40" height="14" transform="translate(136 156) rotate(30)"/>
+    <use href="#butt" width="40" height="14" transform="translate(178 148) rotate(-6)"/>
+    <use href="#butt" width="40" height="14" transform="translate(102 128) rotate(16)"/>
+    <use href="#butt" width="40" height="14" transform="translate(146 130) rotate(-24)"/>
+    <use href="#butt" width="40" height="14" transform="translate(184 124) rotate(20)"/>
+    <use href="#butt" width="40" height="14" transform="translate(110 104) rotate(-34)"/>
+    <use href="#butt" width="40" height="14" transform="translate(150 106) rotate(6)"/>
+    <use href="#butt" width="40" height="14" transform="translate(186 100) rotate(-12)"/>
+    <use href="#butt" width="40" height="14" transform="translate(126 84) rotate(18)"/>
+    <use href="#butt" width="40" height="14" transform="translate(170 80) rotate(-26)"/>
+  </g>
+
+  <!-- the glass -->
+  <rect x="94" y="66" width="132" height="146" rx="18" fill="none" stroke="#6d28d9" stroke-width="5"/>
+  <path d="M108 86v100" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-opacity=".8"/>
+  <!-- lid -->
+  <rect x="88" y="44" width="144" height="26" rx="8" fill="#ff4f8b"/>
+  <path d="M100 52v10M116 52v10M132 52v10M148 52v10M164 52v10M180 52v10M196 52v10M212 52v10" stroke="#e0336f" stroke-width="3"/>
+
+  <!-- a few that didn't fit -->
+  <use href="#butt" width="40" height="14" transform="translate(30 196) rotate(-10)"/>
+  <use href="#butt" width="40" height="14" transform="translate(246 200) rotate(16)"/>
+  <use href="#butt" width="40" height="14" transform="translate(256 180) rotate(-40)"/>
+</svg>

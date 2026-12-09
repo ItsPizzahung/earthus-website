@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <!-- An armchair catching fire from a cigarette left in an ashtray -->
+  <rect width="320" height="240" rx="24" fill="#ffe3dc"/>
+
+  <!-- wallpaper stripes and floor -->
+  <g fill="#ffd1c4">
+    <rect x="40" y="16" width="14" height="170"/>
+    <rect x="90" y="16" width="14" height="170"/>
+    <rect x="140" y="16" width="14" height="170"/>
+    <rect x="190" y="16" width="14" height="170"/>
+    <rect x="240" y="16" width="14" height="170"/>
+  </g>
+  <rect x="16" y="186" width="288" height="38" rx="10" fill="#b5784a"/>
+
+  <!-- armchair -->
+  <rect x="70" y="72" width="150" height="90" rx="22" fill="#0f8f9c"/>
+  <rect x="56" y="112" width="40" height="70" rx="16" fill="#0b6f79"/>
+  <rect x="194" y="112" width="40" height="70" rx="16" fill="#0b6f79"/>
+  <rect x="86" y="132" width="118" height="44" rx="12" fill="#13a8b6"/>
+  <rect x="78" y="176" width="10" height="16" fill="#5a3c26"/>
+  <rect x="202" y="176" width="10" height="16" fill="#5a3c26"/>
+
+  <!-- flames on the seat -->
+  <path d="M110 140c-10-24 8-30 4-52c16 10 24 26 18 44c8-6 10-16 8-26c14 14 18 32 6 46z" fill="#ff3b30"/>
+  <path d="M120 140c-4-14 6-20 4-32c10 8 14 18 10 30c4-4 6-10 4-16c8 8 8 18 2 22z" fill="#ff7a1a"/>
+  <path d="M128 140c-2-8 4-12 2-18c6 6 8 12 4 18z" fill="#ffd447"/>
+
+  <!-- smoke -->
+  <g fill="#8d877d" fill-opacity=".45">
+    <circle cx="140" cy="60" r="14"/>
+    <circle cx="156" cy="44" r="18"/>
+    <circle cx="178" cy="30" r="14"/>
+  </g>
+
+  <!-- side table with ashtray -->
+  <rect x="246" y="140" width="50" height="8" rx="3" fill="#7a3e1d"/>
+  <rect x="266" y="148" width="10" height="40" fill="#7a3e1d"/>
+  <ellipse cx="271" cy="136" rx="20" ry="6" fill="#8e9aaf"/>
+  <rect x="251" y="128" width="40" height="8" rx="4" fill="#b8c4cc"/>
+  <rect x="262" y="122" width="30" height="6" rx="2" fill="#fff8ec" transform="rotate(-18 262 122)"/>
+  <circle cx="260" cy="128" r="3" fill="#ff3b30"/>
+</svg>
