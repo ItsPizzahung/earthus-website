@@ -364,6 +364,7 @@
       lastTick = now;
       const secondsOpen = (now - pageOpenedAt) / 1000;
       ticker.textContent = formatNumber(Math.floor(secondsOpen * buttsPerSecond));
+      ticker.style.setProperty("--chars", ticker.textContent.length);   // lets the CSS shrink long numbers to fit
     }
 
     // Move the butt along the route, one trip every 9 seconds

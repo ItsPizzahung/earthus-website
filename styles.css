@@ -439,20 +439,24 @@ html[lang="en"] .lang-option-en {
 .counter {
   padding: 4px 0 4px 20px;
   border-left: 4px dashed var(--pink);
+  container-type: inline-size;   /* lets the number size itself to this box */
 }
 
 .counter p { margin: 0; }
 
 .counter-label { font: 600 15px/1.3 var(--font-display); }
 
+/* the live counter: always one line. script.js sets --chars to the number of
+   characters showing, so the number stays big while short and shrinks to fit as it grows */
 .counter-number {
+  --chars: 7;
   margin: 8px 0 !important;
   color: var(--num);
-  font: 800 clamp(38px, 5.2vw, 64px)/1.05 var(--font-display);
-  font-stretch: 125%;
+  font: 800 clamp(22px, calc(100cqi / (var(--chars) * .64)), 64px)/1.05 var(--font-display);
+  font-stretch: 110%;
   font-variant-numeric: tabular-nums;
   letter-spacing: -.01em;
-  overflow-wrap: anywhere;
+  white-space: nowrap;
 }
 
 .counter-note {

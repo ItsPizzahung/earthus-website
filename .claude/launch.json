@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:\\Users\\PC\\AppData\\Local\\Temp\\claude\\04bacfa3e5d16f3a\\beaf4dc2-904c-4956-9860-6dfe70222005\\scratchpad\\serve.ps1", "-Root", "C:\\Users\\PC\\Documents\\vscode\\earthus-website"],
+      "port": 8765
+    }
+  ]
+}
