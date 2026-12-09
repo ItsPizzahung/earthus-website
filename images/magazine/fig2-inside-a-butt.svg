@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" font-family="Archivo, Arial, sans-serif">
+  <!-- Artwork brief 2: cutaway of a discarded filter, plus a small panel of rain carrying dissolved substances into a puddle -->
+  <rect width="1000" height="460" rx="20" fill="#fff8ec"/>
+
+  <!-- main panel: the cutaway -->
+  <g transform="translate(60 120)">
+    <ellipse cx="0" cy="110" rx="26" ry="70" fill="#4a3f36"/>
+    <path d="M0 40h420a26 70 0 0 1 0 140H0z" fill="#ff7a1a"/>
+    <path d="M60 70h300v80H60z" fill="#fff3dc" stroke="#c2410c" stroke-width="3" stroke-dasharray="7 5"/>
+    <g stroke="#e8d6ad" stroke-width="2.2" fill="none">
+      <path d="M62 78c40 6 80-6 120 2s90 6 120-2s40 4 56 2"/>
+      <path d="M62 90c40-6 80 6 120-2s90-6 120 2s40-4 56-2"/>
+      <path d="M62 102c40 6 80-6 120 2s90 6 120-2s40 4 56 2"/>
+      <path d="M62 114c40-6 80 6 120-2s90-6 120 2s40-4 56-2"/>
+      <path d="M62 126c40 6 80-6 120 2s90 6 120-2s40 4 56 2"/>
+      <path d="M62 138c40-6 80 6 120-2s90-6 120 2s40-4 56-2"/>
+    </g>
+    <g>
+      <circle cx="96" cy="96" r="5" fill="#8a5a2b"/>
+      <circle cx="150" cy="122" r="4" fill="#c77dff"/>
+      <circle cx="205" cy="88" r="5" fill="#8a5a2b"/>
+      <circle cx="250" cy="130" r="4" fill="#22a55a"/>
+      <circle cx="300" cy="100" r="5" fill="#c77dff"/>
+      <circle cx="330" cy="140" r="4" fill="#8a5a2b"/>
+    </g>
+    <ellipse cx="420" cy="110" rx="26" ry="70" fill="#e8d6ad"/>
+    <ellipse cx="422" cy="112" rx="15" ry="44" fill="#b98d4f" fill-opacity=".6"/>
+    <g stroke="#b98d4f" stroke-width="2" fill="none" stroke-linecap="round">
+      <path d="M452 80c18-8 30 6 46-2"/>
+      <path d="M454 112c20 6 32-8 50 0"/>
+      <path d="M450 142c16 10 30 2 44 10"/>
+    </g>
+  </g>
+
+  <!-- callouts -->
+  <g font-size="17" fill="#1f1a14">
+    <path d="M240 196V60" stroke="#1f1a14" stroke-width="1.5"/><circle cx="240" cy="196" r="4" fill="#1f1a14"/>
+    <text x="150" y="48" font-weight="700">Cellulose acetate fibres</text>
+    <path d="M360 220V380" stroke="#1f1a14" stroke-width="1.5"/><circle cx="360" cy="220" r="4" fill="#1f1a14"/>
+    <text x="250" y="402" font-weight="700">Retained residues</text>
+    <text x="250" y="424" font-size="14" fill="#5b5248">e.g. nicotine, metals, other compounds</text>
+    <path d="M560 230h20V110" stroke="#1f1a14" stroke-width="1.5" fill="none"/>
+    <text x="500" y="98" font-weight="700">Loose plastic fibres</text>
+  </g>
+
+  <!-- small panel: rain to puddle -->
+  <g transform="translate(690 60)">
+    <rect width="270" height="340" rx="16" fill="#d9f7fa" stroke="#0f8f9c" stroke-width="2"/>
+    <g stroke="#3fa7d6" stroke-width="3" stroke-linecap="round">
+      <path d="M50 30l-6 14M100 26l-6 14M150 34l-6 14M200 26l-6 14M76 66l-6 14M176 62l-6 14M126 70l-6 14"/>
+    </g>
+    <g transform="translate(80 150) rotate(-8)">
+      <rect x="0" y="2" width="30" height="20" fill="#fff8ec" stroke="#c9bca6"/>
+      <rect x="30" y="0" width="58" height="24" rx="5" fill="#ff7a1a"/>
+    </g>
+    <g fill="#a86b2d" fill-opacity=".7">
+      <path d="M130 186q6 12 0 18q-6-6 0-18z"/>
+      <path d="M100 196q6 12 0 18q-6-6 0-18z"/>
+    </g>
+    <ellipse cx="135" cy="268" rx="110" ry="30" fill="#7fd8ff"/>
+    <ellipse cx="128" cy="266" rx="54" ry="14" fill="#a86b2d" fill-opacity=".35"/>
+    <text x="135" y="318" font-size="15" font-weight="700" text-anchor="middle" fill="#1f1a14">Rain carries dissolved</text>
+    <text x="135" y="336" font-size="15" font-weight="700" text-anchor="middle" fill="#1f1a14">substances into a puddle</text>
+  </g>
+
+  <text x="60" y="446" font-size="13" fill="#5b5248">Not to scale. Different substances are released in different, often small, amounts.</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" font-family="Archivo, Arial, sans-serif">
+  <!-- Artwork brief 3: pavement turning into a soil cross-section, rain moving down, fibres dispersing, roots and an earthworm -->
+  <defs>
+    <clipPath id="card"><rect width="1000" height="460" rx="20"/></clipPath>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f6fd1"/></marker>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="460" fill="#cfeeff"/>
+    <g stroke="#3fa7d6" stroke-width="3" stroke-linecap="round">
+      <path d="M380 20l-7 16M450 40l-7 16M520 18l-7 16M600 44l-7 16M680 22l-7 16M760 40l-7 16M840 20l-7 16M560 76l-7 16M720 80l-7 16"/>
+    </g>
+    <rect x="0" y="150" width="330" height="40" fill="#ffd447"/>
+    <g stroke="#e0b62c" stroke-width="2"><path d="M80 150v40M170 150v40M260 150v40"/></g>
+    <rect x="0" y="190" width="330" height="270" fill="#c9b99b"/>
+    <path d="M0 190h330" stroke="#a89878" stroke-width="3"/>
+    <path d="M330 150h670v14H330z" fill="#3f8f3a"/>
+    <rect x="330" y="164" width="670" height="296" fill="#a0562b"/>
+    <path d="M330 330q160 14 335 0t335 0v130H330z" fill="#7a3e1d"/>
+    <g fill="#c98a5c"><ellipse cx="420" cy="250" rx="9" ry="6"/><ellipse cx="900" cy="230" rx="7" ry="5"/><ellipse cx="760" cy="400" rx="9" ry="6"/></g>
+
+    <g transform="translate(470 128) rotate(-6)">
+      <rect x="0" y="4" width="34" height="22" fill="#fff8ec" stroke="#c9bca6"/>
+      <rect x="34" y="2" width="64" height="26" rx="6" fill="#ff7a1a"/>
+      <circle cx="48" cy="10" r="2" fill="#c2410c"/><circle cx="64" cy="20" r="2" fill="#c2410c"/><circle cx="82" cy="10" r="2" fill="#c2410c"/>
+    </g>
+
+    <g stroke="#1f6fd1" stroke-width="3" fill="none" stroke-dasharray="6 6" marker-end="url(#arrow)">
+      <path d="M520 180q-10 50 6 100"/>
+      <path d="M560 180q16 60 -4 120"/>
+      <path d="M600 178q30 40 50 90"/>
+    </g>
+    <g stroke="#fff3dc" stroke-width="2" fill="none" stroke-linecap="round">
+      <path d="M500 230q8-6 16 0"/><path d="M580 260q6 6 14 0"/><path d="M640 300q8-6 16 0"/><path d="M540 320q6 6 14 0"/><path d="M690 250q8-6 16 0"/>
+    </g>
+
+    <path d="M780 150q-4-40 0-70" stroke="#2f9e44" stroke-width="5" fill="none"/>
+    <g fill="#51cf66"><circle cx="768" cy="78" r="13"/><circle cx="792" cy="78" r="13"/><circle cx="780" cy="58" r="13"/></g>
+    <path d="M780 164q-14 50-6 110M780 168q20 40 14 96M780 176q-34 24-40 70" stroke="#ffe0b8" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M900 150q6-30 0-50" stroke="#2f9e44" stroke-width="4" fill="none"/>
+    <path d="M888 100q12-20 24 0q-12 8-24 0z" fill="#51cf66"/>
+    <path d="M900 164q-8 40 0 80M900 168q14 30 10 60" stroke="#ffe0b8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+    <path d="M820 380q20-18 40 0t40 0t30 -6" stroke="#ff8fb4" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <circle cx="928" cy="372" r="2" fill="#1f1a14"/>
+
+    <g font-size="18" font-weight="800" fill="#1f1a14">
+      <text x="24" y="138">Pavement</text>
+      <text x="354" y="138">Soil surface</text>
+    </g>
+    <g font-size="16" font-weight="700" fill="#fff8ec">
+      <text x="360" y="220">Rainwater carries</text>
+      <text x="360" y="240">substances down</text>
+      <text x="580" y="390">Filter fibres spread</text>
+      <text x="740" y="440">Roots and soil life</text>
+    </g>
+  </g>
+</svg>

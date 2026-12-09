@@ -1,0 +1,399 @@
+/* =========================================================
+   From Street to Sea – magazine article page (magazine.html)
+   Uses the colours and fonts from styles.css, plus the
+   long-form layout below.
+   ========================================================= */
+
+.mag {
+  --paper: light-dark(#fbf6ec, #14181f);
+  --column: 680px;
+  --wide: 1080px;
+  background: var(--paper);
+}
+
+/* ---------- top bar ---------- */
+
+.mag-bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px max(5vw, 16px);
+  background: color-mix(in srgb, var(--paper) 94%, transparent);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--line);
+}
+
+.mag-bar .brand { font-size: 17px; }
+
+.mag-back {
+  padding: 8px 14px;
+  border: 2px solid currentColor;
+  border-radius: 999px;
+  font: 700 14px/1.2 var(--font-display);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.mag-back:hover {
+  border-color: var(--pink);
+  color: var(--pink);
+}
+
+.mag-bar .brand svg { flex: none; }
+
+@media (max-width: 480px) {
+  .mag-bar .brand { gap: 8px; font-size: 15px; }
+  .mag-back { padding: 6px 10px; font-size: 13px; }
+}
+
+/* reading progress line under the bar */
+.mag-progress {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--street), var(--filter), var(--pink), var(--water), var(--sea));
+}
+
+/* ---------- cover ---------- */
+
+.mag-cover {
+  max-width: var(--wide);
+  margin: 0 auto;
+  padding: clamp(28px, 5vw, 64px) max(5vw, 16px) 0;
+}
+
+.mag-kicker {
+  display: inline-block;
+  margin: 0 0 16px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--pink);
+  color: #1f1a14;
+  font: 800 13px/1.4 var(--font-display);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.mag-title {
+  margin: 0;
+  font-size: clamp(48px, 9vw, 112px);
+  font-stretch: 112%;
+  line-height: .95;
+  letter-spacing: -.03em;
+}
+
+.mag-title span { color: var(--filter); }
+
+.mag-deck {
+  max-width: 34ch;
+  margin: 18px 0 0;
+  font: 400 clamp(20px, 2.4vw, 28px)/1.3 var(--font-text);
+  font-style: italic;
+  color: var(--muted);
+}
+
+.mag-byline {
+  margin: 20px 0 0;
+  color: var(--muted);
+  font: 600 14px/1.4 var(--font-display);
+}
+
+.mag-byline-vi {
+  display: block;
+  margin-top: 4px;
+  font-weight: 400;
+}
+
+/* ---------- figures ---------- */
+
+.mag-figure {
+  max-width: var(--wide);
+  margin: clamp(32px, 5vw, 56px) auto;
+  padding: 0 max(5vw, 16px);
+}
+
+.mag-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
+}
+
+.mag-figure figcaption {
+  max-width: var(--column);
+  margin: 12px auto 0;
+  color: var(--muted);
+  font: 500 14px/1.5 var(--font-display);
+}
+
+.mag-figure figcaption b {
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.mag-cover-figure { margin-top: clamp(24px, 4vw, 40px); }
+
+/* ---------- abstract + contents ---------- */
+
+.mag-abstract {
+  max-width: var(--column);
+  margin: 0 auto;
+  padding: 0 max(5vw, 16px);
+}
+
+.mag-abstract-box {
+  padding: clamp(20px, 3vw, 32px);
+  border-left: 6px solid var(--filter);
+  border-radius: 6px;
+  background: light-dark(#fff, #1a2130);
+}
+
+.mag-label {
+  margin: 0 0 10px;
+  color: var(--filter);
+  font: 800 13px/1.4 var(--font-display);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.mag-abstract-box p:not(.mag-label) {
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.mag-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mag-keywords li {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--water) 16%, transparent);
+  font: 600 13px/1.5 var(--font-display);
+}
+
+.mag-contents {
+  margin: 32px 0 0;
+}
+
+.mag-contents ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: toc;
+}
+
+.mag-contents li { counter-increment: toc; }
+
+.mag-contents a {
+  display: flex;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  font: 600 15px/1.35 var(--font-display);
+  text-decoration: none;
+}
+
+.mag-contents a::before {
+  content: counter(toc, decimal-leading-zero);
+  color: var(--filter);
+  font-weight: 800;
+}
+
+.mag-contents a:hover { color: var(--pink); }
+
+@media (max-width: 600px) {
+  .mag-contents ol { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- the article text ---------- */
+
+.mag-article {
+  padding-bottom: clamp(40px, 6vw, 80px);
+}
+
+.mag-section {
+  scroll-margin-top: 80px;
+}
+
+.mag-section > :not(.mag-figure):not(.mag-stats) {
+  max-width: var(--column);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: max(5vw, 16px);
+  padding-right: max(5vw, 16px);
+  box-sizing: content-box;
+}
+
+.mag-section > p {
+  margin-bottom: 1.1em;
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+.mag-section-head {
+  margin-top: clamp(48px, 7vw, 88px) !important;
+  margin-bottom: 20px !important;
+}
+
+.mag-num {
+  display: block;
+  color: var(--filter);
+  font: 800 clamp(48px, 7vw, 80px)/1 var(--font-display);
+  font-stretch: 112%;
+  letter-spacing: -.02em;
+}
+
+.mag-section h2 {
+  max-width: none;
+  margin-top: 4px;
+  font-size: clamp(28px, 4vw, 42px);
+}
+
+.mag-section h3 {
+  margin-top: 36px;
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+.mag-section h3 span {
+  margin-right: 8px;
+  color: var(--filter);
+}
+
+/* big first letter of the introduction */
+.mag-dropcap::first-letter {
+  float: left;
+  margin: 6px 10px 0 0;
+  color: var(--filter);
+  font: 800 76px/.8 var(--font-display);
+}
+
+/* pull quotes */
+.mag-pull {
+  margin-top: 36px !important;
+  margin-bottom: 36px !important;
+  padding-top: 18px !important;
+  padding-bottom: 18px !important;
+  border-top: 4px solid var(--pink);
+  border-bottom: 4px solid var(--pink);
+  font: 800 clamp(22px, 2.8vw, 30px)/1.25 var(--font-display);
+  letter-spacing: -.01em;
+}
+
+.mag-pull::before {
+  content: "“";
+  color: var(--pink);
+}
+
+.mag-pull::after {
+  content: "”";
+  color: var(--pink);
+}
+
+/* formula box in section 8 */
+.mag-formula {
+  margin-top: 8px !important;
+  margin-bottom: 24px !important;
+  padding: 18px 22px !important;
+  border-radius: 12px;
+  background: var(--street);
+  color: #1f1a14;
+  font: 800 clamp(17px, 2vw, 21px)/1.4 var(--font-display);
+  text-align: center;
+}
+
+/* headline numbers from the Hanoi study */
+.mag-stats {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  max-width: var(--wide);
+  margin: 28px auto;
+  padding: 0 max(5vw, 16px);
+}
+
+.mag-stats div {
+  padding: 18px;
+  border-radius: 14px;
+  background: var(--purple);
+  color: #fff8ec;
+}
+
+.mag-stats b {
+  display: block;
+  color: var(--street);
+  font: 800 clamp(26px, 3vw, 38px)/1 var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+
+.mag-stats span {
+  display: block;
+  margin-top: 6px;
+  font: 600 14px/1.3 var(--font-display);
+}
+
+@media (max-width: 860px) {
+  .mag-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ---------- references ---------- */
+
+.mag-refs {
+  max-width: var(--column);
+  margin: 0 auto;
+  padding: clamp(32px, 5vw, 56px) max(5vw, 16px);
+  border-top: 1px solid var(--line);
+}
+
+.mag-refs h2 {
+  max-width: none;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.mag-refs ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mag-refs li {
+  margin: 0 0 12px;
+  padding-left: 1.6em;
+  text-indent: -1.6em;
+  font-size: 15px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- end of article ---------- */
+
+.mag-end {
+  padding: 40px max(5vw, 16px);
+  background: var(--purple);
+  color: #f3eee6;
+  text-align: center;
+}
+
+.mag-end p {
+  margin: 0 0 16px;
+  font: 600 16px/1.5 var(--font-display);
+}
+
+.mag-end .btn-primary { box-shadow: 4px 4px 0 var(--pink); }

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" font-family="Archivo, Arial, sans-serif">
+  <!-- Artwork brief 4: street drain, canal, then a larger river; the butt travels from land into water -->
+  <defs>
+    <clipPath id="card"><rect width="1200" height="440" rx="20"/></clipPath>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff4f8b"/></marker>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="440" fill="#d9f7fa"/>
+    <g fill="#8ea3b8"><circle cx="120" cy="50" r="24"/><circle cx="152" cy="40" r="30"/><circle cx="188" cy="52" r="22"/><rect x="100" y="50" width="110" height="24" rx="12"/></g>
+    <g stroke="#3fa7d6" stroke-width="3" stroke-linecap="round"><path d="M120 90l-5 12M150 96l-5 12M180 90l-5 12M135 120l-5 12M165 124l-5 12"/></g>
+
+    <g fill="#ffc93c"><rect x="20" y="130" width="90" height="140"/><rect x="230" y="100" width="70" height="170"/></g>
+    <rect x="120" y="160" width="100" height="110" fill="#ff8fb4"/>
+    <g fill="#1f9e74"><rect x="36" y="150" width="20" height="26"/><rect x="72" y="150" width="20" height="26"/><rect x="138" y="180" width="22" height="26"/><rect x="178" y="180" width="22" height="26"/><rect x="246" y="120" width="16" height="22"/><rect x="270" y="120" width="16" height="22"/></g>
+
+    <rect x="0" y="270" width="380" height="24" fill="#d8d2c6"/>
+    <rect x="0" y="294" width="380" height="146" fill="#5a5a5a"/>
+    <path d="M30 360h60M130 360h60M230 360h60" stroke="#ffd447" stroke-width="6"/>
+    <rect x="320" y="268" width="56" height="14" rx="3" fill="#3b3a38"/>
+    <g stroke="#7a776f" stroke-width="3"><path d="M330 268v14M342 268v14M354 268v14M366 268v14"/></g>
+    <path d="M348 282v40q0 20 20 20h120" stroke="#3b3a38" stroke-width="26" fill="none"/>
+
+    <rect x="490" y="270" width="250" height="170" fill="#b8b2a6"/>
+    <rect x="510" y="300" width="210" height="140" fill="#3fa7b2"/>
+    <path d="M520 330q20-6 40 0t40 0t40 0t40 0t40 0" stroke="#fff" stroke-opacity=".4" stroke-width="3" fill="none"/>
+
+    <g fill="#22a55a"><circle cx="770" cy="240" r="30"/><circle cx="800" cy="226" r="24"/></g>
+    <rect x="780" y="250" width="10" height="30" fill="#7a3e1d"/>
+    <g fill="#5fd38d"><path d="M450 270q10-30 20 0z"/><path d="M466 270q10-24 20 0z"/></g>
+
+    <path d="M740 300q120-20 240 10t220 -10V440H740z" fill="#0f8f9c"/>
+    <path d="M760 360q30-8 60 0t60 0t60 0t60 0t60 0t60 0t60 0" stroke="#fff" stroke-opacity=".35" stroke-width="3" fill="none"/>
+    <path d="M740 270q120-10 240 20t220-20v20q-100 20-220 10t-240-10z" fill="#3f8f3a"/>
+
+    <path d="M300 262q30 0 48 14q0 50 30 62h110q40 0 60 10t110 6q80-2 160 14t200 16" stroke="#ff4f8b" stroke-width="4" stroke-dasharray="10 8" fill="none" marker-end="url(#arrow)"/>
+    <g transform="translate(270 248)"><rect x="0" y="2" width="12" height="9" fill="#fff8ec" stroke="#c9bca6"/><rect x="12" y="1" width="22" height="11" rx="2.5" fill="#ff7a1a"/></g>
+    <g transform="translate(600 342) rotate(8)"><rect x="0" y="2" width="12" height="9" fill="#fff8ec" stroke="#c9bca6"/><rect x="12" y="1" width="22" height="11" rx="2.5" fill="#ff7a1a"/></g>
+    <g transform="translate(980 376) rotate(-6)"><rect x="0" y="2" width="12" height="9" fill="#fff8ec" stroke="#c9bca6"/><rect x="12" y="1" width="22" height="11" rx="2.5" fill="#ff7a1a"/></g>
+
+    <text x="230" y="250" font-size="20" font-weight="800" fill="#1f1a14">Street drain</text>
+    <g font-size="20" font-weight="800" fill="#fff8ec">
+      <text x="530" y="420">Canal</text>
+      <text x="1060" y="420">River</text>
+    </g>
+  </g>
+</svg>

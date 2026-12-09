@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" font-family="Archivo, Arial, sans-serif">
+  <!-- Artwork brief 6: three small educational panels -->
+
+  <!-- Panel 1: fire risk -->
+  <rect width="380" height="430" rx="20" fill="#ffe3dc"/>
+  <text x="24" y="44" font-size="22" font-weight="800" fill="#1f1a14">1. Fire risk</text>
+  <path d="M60 330q40-40 90 0q-40 20-90 0z" fill="#c98a3c"/>
+  <path d="M140 340q50-30 90 10q-50 14-90-10z" fill="#b5784a"/>
+  <path d="M210 320q40-40 100 0q-50 24-100 0z" fill="#d9a54a"/>
+  <path d="M90 360q50-24 100 6q-50 16-100-6z" fill="#a0562b"/>
+  <g transform="translate(130 296) rotate(-12)">
+    <rect x="0" y="0" width="70" height="12" fill="#fff8ec" stroke="#c9bca6"/>
+    <rect x="70" y="-1" width="34" height="14" rx="3" fill="#ff7a1a"/>
+  </g>
+  <circle cx="130" cy="310" r="16" fill="#ff3b30" fill-opacity=".25"/>
+  <circle cx="130" cy="310" r="7" fill="#ff3b30"/>
+  <path d="M128 296c-10-16 8-22-2-40c-6-12 4-18 0-30" stroke="#8d877d" stroke-width="3" fill="none" stroke-linecap="round" stroke-opacity=".6"/>
+  <text x="24" y="398" font-size="15" fill="#5b5248">A butt that isn't fully put out</text>
+  <text x="24" y="418" font-size="15" fill="#5b5248">can light dry material.</text>
+
+  <!-- Panel 2: children and pets -->
+  <g transform="translate(410 0)">
+    <rect width="380" height="430" rx="20" fill="#e3f7ea"/>
+    <text x="24" y="44" font-size="22" font-weight="800" fill="#1f1a14">2. Out of reach</text>
+    <rect x="0" y="300" width="380" height="70" fill="#8fd694"/>
+    <rect x="290" y="160" width="14" height="140" fill="#7a3e1d"/>
+    <circle cx="297" cy="150" r="46" fill="#22a55a"/>
+    <g transform="translate(110 200)">
+      <circle cx="0" cy="0" r="20" fill="#f6c89f"/>
+      <path d="M-19 -4q19-30 38 0q-19-12-38 0z" fill="#3a2a1a"/>
+      <rect x="-20" y="22" width="40" height="50" rx="12" fill="#3a86ff"/>
+      <path d="M-10 72v26M10 72v26" stroke="#2b2a28" stroke-width="8" stroke-linecap="round"/>
+      <path d="M-20 34l-14 22M20 34l14 22" stroke="#3a86ff" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(220 276)">
+      <ellipse cx="0" cy="0" rx="34" ry="16" fill="#c98a5c"/>
+      <circle cx="34" cy="-12" r="14" fill="#c98a5c"/>
+      <path d="M40 -24l6-12l4 14z" fill="#8a4a24"/>
+      <circle cx="40" cy="-14" r="2" fill="#1f1a14"/>
+      <path d="M-20 12v16M-6 12v16M10 12v16M22 12v16" stroke="#c98a5c" stroke-width="6" stroke-linecap="round"/>
+      <path d="M-34 -4q-14-10-12-20" stroke="#c98a5c" stroke-width="6" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(160 330)">
+      <rect x="0" y="2" width="12" height="9" fill="#fff8ec" stroke="#c9bca6"/><rect x="12" y="1" width="22" height="11" rx="2.5" fill="#ff7a1a"/>
+    </g>
+    <circle cx="177" cy="337" r="26" fill="none" stroke="#e63946" stroke-width="4" stroke-dasharray="6 5"/>
+    <text x="24" y="398" font-size="15" fill="#5b5248">Keep butts away from children</text>
+    <text x="24" y="418" font-size="15" fill="#5b5248">and animals, and bin them safely.</text>
+  </g>
+
+  <!-- Panel 3: smoke is not the same as a butt -->
+  <g transform="translate(820 0)">
+    <rect width="380" height="430" rx="20" fill="#efe6ff"/>
+    <text x="24" y="44" font-size="22" font-weight="800" fill="#1f1a14">3. Don't mix them up</text>
+    <rect x="24" y="66" width="332" height="132" rx="14" fill="#fff" stroke="#6d28d9" stroke-width="2"/>
+    <g fill="#8d877d" fill-opacity=".55"><circle cx="70" cy="130" r="18"/><circle cx="92" cy="112" r="22"/><circle cx="116" cy="130" r="16"/></g>
+    <text x="150" y="104" font-size="20" font-weight="800" fill="#1f1a14">Tobacco smoke</text>
+    <text x="150" y="132" font-size="15" fill="#5b5248">The “about 7,000</text>
+    <text x="150" y="152" font-size="15" fill="#5b5248">chemicals” figure is</text>
+    <text x="150" y="172" font-size="15" fill="#5b5248">about smoke.</text>
+    <text x="190" y="230" font-size="32" font-weight="800" text-anchor="middle" fill="#e63946">≠</text>
+    <rect x="24" y="246" width="332" height="132" rx="14" fill="#fff" stroke="#ff7a1a" stroke-width="2"/>
+    <g transform="translate(44 300)"><rect x="0" y="2" width="24" height="18" fill="#fff8ec" stroke="#c9bca6"/><rect x="24" y="0" width="48" height="22" rx="5" fill="#ff7a1a"/></g>
+    <text x="150" y="284" font-size="20" font-weight="800" fill="#1f1a14">Discarded butt</text>
+    <text x="150" y="312" font-size="15" fill="#5b5248">Plastic fibres plus</text>
+    <text x="150" y="332" font-size="15" fill="#5b5248">retained residues: a</text>
+    <text x="150" y="352" font-size="15" fill="#5b5248">different set of risks.</text>
+    <text x="24" y="412" font-size="14" fill="#5b5248">Claims about one shouldn't be used for the other.</text>
+  </g>
+</svg>
