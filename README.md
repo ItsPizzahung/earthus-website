@@ -1,2 +1,2 @@
-# ecohealth-website
-Project ecohealth website
+# Earth & Us
+CAS project
