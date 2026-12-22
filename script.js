@@ -2,13 +2,12 @@
    From Street to Sea – page script
    What this file does:
      1. Builds the little picture charts (houses, dots, fish)
-     2. Counts numbers up from zero when a page opens
-     3. Draws the animated cutaway picture on the home page
-     4. Runs the live butt counter and the travelling butt
-     5. Switches between pages (the site is one HTML file)
-     6. Flips the myth cards
-     7. Runs the butt calculator
-     8. Runs the "count the butts on your street" tool
+     2. Draws the animated cutaway picture on the home page
+     3. Runs the live butt counter and the travelling butt
+     4. Switches between pages (the site is one HTML file)
+     5. Flips the myth cards
+     6. Runs the butt calculator
+     7. Runs the "count the butts on your street" tool
    ========================================================= */
 
 (function () {
@@ -110,58 +109,7 @@
   }
 
 
-  /* ---------- 2. Count numbers up from zero ---------- */
-
-  function countUp(container) {
-    for (const el of container.querySelectorAll(".count-up")) {
-      // Remember the real text the first time we see it
-      if (!el.dataset.text) el.dataset.text = el.textContent;
-      const finalText = el.dataset.text;
-
-      // Split "giảm 57%" into "giảm ", "57" and "%"
-      const match = finalText.match(/^(\D*?)(\d[\d.,]*\d|\d)(\D*)$/);
-      cancelAnimationFrame(el.animationFrame);
-
-      if (!match || reduceMotion) {
-        el.textContent = finalText;
-        continue;
-      }
-
-      // Vietnamese writes 15.000 and 2,86; English writes 15,000 and 2.86
-      const isVietnamese = el.lang === "vi";
-      const thousandsMark = isVietnamese ? "." : ",";
-      const decimalMark = isVietnamese ? "," : ".";
-      const locale = isVietnamese ? "vi-VN" : "en-US";
-
-      const [, before, numberText, after] = match;
-      const [wholePart, decimalPart = ""] = numberText.split(decimalMark);
-      const target = parseFloat(wholePart.split(thousandsMark).join("") + "." + (decimalPart || "0"));
-      const decimals = decimalPart.length;
-      const useThousands = wholePart.includes(thousandsMark);
-      const startTime = performance.now();
-      const duration = 1200;
-
-      const format = (value) => useThousands
-        ? value.toLocaleString(locale, { minimumFractionDigits: decimals, maximumFractionDigits: decimals })
-        : value.toFixed(decimals).replace(".", decimalMark);
-
-      const step = (now) => {
-        const progress = Math.min(1, (now - startTime) / duration);
-        if (progress < 1) {
-          el.textContent = before + format(target * easeOut(progress)) + after;
-          el.animationFrame = requestAnimationFrame(step);
-        } else {
-          el.textContent = finalText;
-        }
-      };
-
-      el.textContent = before + (0).toFixed(decimals) + after;
-      el.animationFrame = requestAnimationFrame(step);
-    }
-  }
-
-
-  /* ---------- 3. The cutaway picture on the home page ---------- */
+  /* ---------- 2. The cutaway picture on the home page ---------- */
   // It is drawn in JavaScript so it fits any screen width exactly.
 
   const scene = $("#scene");
@@ -348,7 +296,7 @@
   new ResizeObserver(drawScene).observe(scene);
 
 
-  /* ---------- 4. Live counter and travelling butt ---------- */
+  /* ---------- 3. Live counter and travelling butt ---------- */
 
   const ticker = $("#ticker");
   const homePage = $("[data-view=home]");
@@ -389,7 +337,7 @@
   requestAnimationFrame(animationLoop);
 
 
-  /* ---------- 5. Switching pages ---------- */
+  /* ---------- 4. Switching pages ---------- */
   // Every page has its own #address. "view" is the big section,
   // "step" is the tab or journey stop inside it.
 
@@ -538,10 +486,9 @@
       target.classList.add("entering");
     }
 
-    // Start the bar, dot and number animations
+    // Start the bar and dot animations
     requestAnimationFrame(() => requestAnimationFrame(() => {
       target.classList.add("visible");
-      countUp(target);
     }));
 
     // Jump to the top and move keyboard focus to the heading
@@ -569,7 +516,7 @@
   showPage();
 
 
-  /* ---------- 6. Myth cards ---------- */
+  /* ---------- 5. Myth cards ---------- */
 
   const checkedCards = new Set();
   const ringFill = $("#ringFill");
@@ -610,7 +557,7 @@
   });
 
 
-  /* ---------- 7. Butt calculator ---------- */
+  /* ---------- 6. Butt calculator ---------- */
 
   const smokersInput = $("#smokers");
   const perDayInput = $("#perDay");
@@ -706,7 +653,7 @@
   calculate();
 
 
-  /* ---------- 8. Count the butts on your street ---------- */
+  /* ---------- 7. Count the butts on your street ---------- */
 
   const buttsInput = $("#buttsCounted");
   const areaInput = $("#areaChecked");
@@ -741,7 +688,7 @@
   updateCount();
 
 
-  /* ---------- 9. The VI / EN switch ---------- */
+  /* ---------- 8. The VI / EN switch ---------- */
 
   // Remember the Vietnamese image descriptions and labels so we can switch back to them
   const altElements = $$("[data-en-alt]");

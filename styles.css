@@ -167,13 +167,15 @@ html[lang="en"] [lang="vi"] {
 
 .illustration {
   display: block;
+  padding: 8px;
+  border-radius: 4px;
+  background: #fff;                          /* same white frame as the photos */
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .2);
   width: clamp(200px, 24vw, 300px);
   height: auto;
   transform: rotate(-1.5deg);
   transition: transform .4s var(--ease);
 }
-
-.illustration:hover { transform: rotate(1deg) scale(1.03); }
 
 /* real photos: a white "printed photo" frame with the credit underneath */
 .photo {
@@ -187,8 +189,6 @@ html[lang="en"] [lang="vi"] {
   transform: rotate(-1.5deg);
   transition: transform .4s var(--ease);
 }
-
-.photo:hover { transform: rotate(1deg) scale(1.03); }
 
 .photo img {
   display: block;
@@ -368,11 +368,11 @@ html[lang="en"] .lang-option-en {
 
 .lang-switch:hover { border-color: var(--pink); }
 
-@media (max-width: 899px) {
+/* Below this width the logo, links and switch no longer fit on one row,
+   so the links move to their own row(s) and the menu stops following the scroll */
+@media (max-width: 1199px) {
   .nav { position: relative; }
-}
 
-@media (max-width: 760px) {
   .nav-inner {
     position: relative;
     flex-direction: column;
@@ -380,7 +380,8 @@ html[lang="en"] .lang-option-en {
     gap: 0;
     padding-top: 6px;
   }
-  /* on phones all the links wrap onto two lines instead of scrolling sideways */
+  .nav .brand { align-self: flex-start; }
+  /* links wrap onto more lines when needed instead of scrolling sideways */
   .links {
     flex-wrap: wrap;
     gap: 2px 0;
@@ -391,7 +392,7 @@ html[lang="en"] .lang-option-en {
   .links a[aria-current=page] { background: color-mix(in srgb, var(--pink) 22%, transparent); }
   .indicator { display: none; }
 
-  /* on phones the switch sits at the top right, next to the site name */
+  /* the switch sits at the top right, next to the site name */
   .lang-switch {
     position: absolute;
     top: 4px;
@@ -399,6 +400,11 @@ html[lang="en"] .lang-option-en {
     min-height: 38px;
   }
   .lang-switch span { padding: 7px 10px; }
+}
+
+/* smallest phones: keep the English site name clear of the switch */
+@media (max-width: 360px) {
+  .nav .brand { gap: 7px; font-size: 15px; font-stretch: 100%; }
 }
 
 
@@ -436,7 +442,7 @@ html[lang="en"] .lang-option-en {
   transition: transform .25s var(--ease), background-color .25s;
 }
 
-.btn:hover { transform: translateY(-2px); }
+.btn:hover { filter: brightness(1.07); }
 
 .btn-primary {
   background: var(--filter);
@@ -479,8 +485,6 @@ html[lang="en"] .lang-option-en {
   transform: rotate(-1.5deg);
   transition: transform .4s var(--ease);
 }
-
-.feature-cover:hover img { transform: rotate(0) scale(1.02); }
 
 .feature-kicker {
   display: inline-block;
@@ -922,19 +926,6 @@ html[lang="en"] .lang-option-en {
   .facts li { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* facts slide in one after another */
-html.js .facts li {
-  opacity: 0;
-  transform: translateX(14px);
-  transition: opacity .5s, transform .5s var(--ease);
-}
-
-html.js .visible .facts li { opacity: 1; transform: none; }
-html.js .visible .facts li:nth-child(2) { transition-delay: .08s; }
-html.js .visible .facts li:nth-child(3) { transition-delay: .16s; }
-html.js .visible .facts li:nth-child(4) { transition-delay: .24s; }
-html.js .visible .facts li:nth-child(5) { transition-delay: .32s; }
-
 /* the box that holds a chart */
 .panel {
   margin: 0;
@@ -1262,7 +1253,7 @@ html.js .visible .dots i.filled {
   transition: background-color .3s, color .3s, transform .25s var(--ease);
 }
 
-.tabs a:hover { transform: translateY(-2px); }
+.tabs a:hover { text-decoration: underline; }
 
 .health .tabs a[aria-current=page] {
   background: var(--ember);
@@ -1376,18 +1367,6 @@ html.js .visible .dots i.filled {
   font: 700 17px/1.3 var(--font-display);
 }
 
-html.js .studies li {
-  opacity: 0;
-  transform: translateY(10px);
-  transition: opacity .5s, transform .5s var(--ease);
-}
-
-html.js .visible .studies li { opacity: 1; transform: none; }
-html.js .visible .studies li:nth-child(2) { transition-delay: .08s; }
-html.js .visible .studies li:nth-child(3) { transition-delay: .16s; }
-html.js .visible .studies li:nth-child(4) { transition-delay: .24s; }
-html.js .visible .studies li:nth-child(5) { transition-delay: .32s; }
-html.js .visible .studies li:nth-child(6) { transition-delay: .4s; }
 
 
 /* ---------- 8. Myth cards ---------- */
@@ -1482,7 +1461,7 @@ html.js .visible .studies li:nth-child(6) { transition-delay: .4s; }
   transition: transform .25s var(--ease);
 }
 
-.flip-button:hover { transform: translateY(-2px); }
+.flip-button:hover { text-decoration: underline; }
 
 .front .flip-button {
   background: #1f1a14;
@@ -1597,7 +1576,6 @@ html:not(.js) .tally { display: none; }
 
 .presets button:hover {
   background: rgba(29, 26, 23, .1);
-  transform: translateY(-2px);
 }
 
 .presets button[aria-pressed=true] {
@@ -1828,7 +1806,6 @@ input[type=number] {
 
 .pager a:hover {
   border-color: var(--pink);
-  transform: translateY(-2px);
 }
 
 .pager a[hidden] {

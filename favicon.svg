@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <!-- the site logo, tilted on a yellow square, for the browser tab -->
+  <rect width="40" height="40" rx="9" fill="#ffd447"/>
+  <g transform="rotate(-30 20 20)" stroke="#1f1a14" stroke-width="1.5">
+    <rect x="3" y="14" width="13" height="12" rx="1" fill="#fff8ec"/>
+    <rect x="16" y="13" width="21" height="14" rx="3" fill="#ff7a1a"/>
+  </g>
+</svg>
