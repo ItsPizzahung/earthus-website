@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Từ phố ra biển – so sánh hai bản</title>
+<meta name="description" content="Xem bản cũ và bản mới của trang Từ phố ra biển.">
+<meta property="og:title" content="Từ phố ra biển – so sánh hai bản">
+<meta property="og:description" content="Xem bản cũ và bản mới của trang Từ phố ra biển.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>
+  // Vietnamese by default, English only if the visitor chose it before (same as the site)
+  try { if (localStorage.getItem('street-to-sea-lang') === 'en') document.documentElement.lang = 'en'; } catch (e) {}
+</script>
+<style>
+  html, body { height: 100%; margin: 0; }
+  body {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    overflow: hidden;
+    background: #fff;
+    font: 600 15px/1.2 system-ui, "Segoe UI", Arial, sans-serif;
+  }
+  html[lang="vi"] [lang="en"],
+  html[lang="en"] [lang="vi"] { display: none; }
+
+  .bar {
+    display: flex;
+    flex: none;
+    gap: 6px;
+    justify-content: center;
+    padding: 6px;
+    background: #1f1a14;
+  }
+  .bar button {
+    flex: 0 1 200px;
+    min-height: 44px;
+    border: 1px solid #7d746a;
+    border-radius: 4px;
+    background: none;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+  }
+  .bar button[aria-pressed="true"] {
+    border-color: #ffd447;
+    background: #ffd447;
+    color: #1f1a14;
+  }
+  .bar button:focus-visible { outline: 3px solid #ff7a1a; outline-offset: 2px; }
+
+  iframe { flex: 1; width: 100%; min-height: 0; border: 0; }
+</style>
+</head>
+<body>
+<div class="bar">
+  <button type="button" data-version="old"><span lang="vi">Bản cũ</span><span lang="en">Old version</span></button>
+  <button type="button" data-version="new"><span lang="vi">Bản mới</span><span lang="en">New version</span></button>
+</div>
+<iframe title="Từ phố ra biển"></iframe>
+
+<script>
+  // The old version is the normal site. The new one is a copy in the ban-moi folder.
+  // Add #old to the link to open on the old version first.
+  const folders = { old: "./", new: "ban-moi/" };
+  const frame = document.querySelector("iframe");
+  const buttons = [...document.querySelectorAll("button")];
+  let version = location.hash === "#old" ? "old" : "new";
+
+  const folderUrl = (name) => new URL(folders[name], location.href.split("#")[0]).href;
+
+  // Which page is open inside the frame, e.g. "#stop-2" or "magazine"
+  function currentPage() {
+    try {
+      const url = frame.contentWindow.location.href;
+      const base = folderUrl(version);
+      return url.startsWith(base) ? url.slice(base.length) : "";
+    } catch (e) {
+      return "";
+    }
+  }
+
+  function show(name, page) {
+    version = name;
+    buttons.forEach((b) => b.setAttribute("aria-pressed", b.dataset.version === name));
+    frame.contentWindow.location.replace(folderUrl(name) + page);
+  }
+
+  buttons.forEach((b) => b.addEventListener("click", () => {
+    if (b.dataset.version !== version) show(b.dataset.version, currentPage());
+  }));
+
+  // Sources and photo credits open in a new tab, because other sites refuse to load in a frame
+  frame.addEventListener("load", () => {
+    try {
+      frame.contentDocument.addEventListener("click", (event) => {
+        const link = event.target.closest("a[href]");
+        if (link && /^https?:/.test(link.href) && new URL(link.href).origin !== location.origin) {
+          link.target = "_blank";
+          link.rel = "noopener";
+        }
+      }, true);
+    } catch (e) {}
+  });
+
+  // Follow the VI/EN button inside the site
+  addEventListener("storage", (event) => {
+    if (event.key === "street-to-sea-lang") document.documentElement.lang = event.newValue === "en" ? "en" : "vi";
+  });
+
+  show(version, "");
+</script>
+</body>
+</html>
